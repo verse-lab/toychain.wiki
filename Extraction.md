@@ -1,5 +1,3 @@
-# Extraction Branch
-
 In the following section I will discuss the developments to the project in the extraction branch and what still needs to be done.
 
 Compared to `master` the `extraction` branch has been refactored slightly and has few additional files.
